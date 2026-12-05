@@ -36,9 +36,19 @@ HTML, CSS
 To be provided.
 
 ## 6. Projects
+### SAM
+- **Description:** To be provided
+- **Technologies:** To be provided
+- **GitHub:** https://github.com/theofficialsam/SAM
+
+### Safe App Lock
+- **Description:** To be provided
+- **Technologies:** To be provided
+- **GitHub:** https://github.com/theofficialsam/Safe-App-Lock
+
 ### SAMS App
-- **Description:** To be confirmed
-- **Technologies:** To be confirmed
+- **Description:** Offline-first attendance management app for managing classes, subjects, students, attendance, reports, and data export/restore.
+- **Technologies:** HTML, JavaScript, Tailwind CSS, IndexedDB, Capacitor 6, jsPDF, SheetJS, html2canvas
 - **GitHub:** https://github.com/theofficialsam/sams-app
 - **Live demo:** To be provided, if available
 
