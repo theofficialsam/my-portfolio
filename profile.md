@@ -4,7 +4,7 @@
 > Fill in the placeholders as we collect and confirm each detail.
 
 ## 1. Basic Information
-- **Display name:** To be provided
+- **Display name:** M.Sammar Ayub
 - **Professional title:** To be provided
 - **Location (optional):** To be provided
 - **Profile photo:** To be provided
