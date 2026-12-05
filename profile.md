@@ -5,7 +5,7 @@
 
 ## 1. Basic Information
 - **Display name:** M.Sammar Ayub
-- **Professional title:** To be provided
+- **Professional title:** Software Engineering Student
 - **Location (optional):** To be provided
 - **Profile photo:** To be provided
 
