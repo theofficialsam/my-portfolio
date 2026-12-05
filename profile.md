@@ -28,7 +28,9 @@ C++, Python, Java, JavaScript
 HTML, CSS
 
 ### Frameworks and Tools
-To be provided.
+- Git
+- GitHub
+- Visual Studio Code (VS Code)
 
 ### Other Skills
 To be provided.
