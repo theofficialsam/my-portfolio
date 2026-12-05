@@ -37,9 +37,11 @@ To be provided.
 
 ## 6. Projects
 ### SAM
-- **Description:** To be provided
-- **Technologies:** To be provided
+- **Description:** A personal AI assistant designed to provide conversational AI responses and retrieve current information through web search. It includes a chat interface, server-side AI integration, voice input/output, and a Gmail assistant. User-owned account integrations and additional connectors are being developed.
+- **Technologies:** Next.js, React, TypeScript, Supabase, Vercel, Hugging Face Inference Providers, Tavily, SearXNG
 - **GitHub:** https://github.com/theofficialsam/SAM
+- **Live demo:** https://sam-seven-swart.vercel.app
+- **Status:** Active development
 
 ### Safe App Lock
 - **Description:** To be provided
