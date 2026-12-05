@@ -57,7 +57,7 @@ None.
 
 ## 8. Links
 - **GitHub:** https://github.com/theofficialsam
-- **LinkedIn:** To be provided
+- **LinkedIn:** Not included
 - **Email for public contact:** To be provided (optional)
 
 ## 9. Career Goals
