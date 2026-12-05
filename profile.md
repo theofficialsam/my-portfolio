@@ -5,7 +5,7 @@
 
 ## 1. Basic Information
 - **Display name:** M.Sammar Ayub
-- **Professional title:** Software Engineering Student
+- **Professional title:** BS Computer Science Student
 - **Location (optional):** To be provided
 - **Profile photo:** To be provided
 
