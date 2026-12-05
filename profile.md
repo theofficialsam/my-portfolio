@@ -22,7 +22,10 @@ To be provided.
 
 ## 5. Skills
 ### Programming Languages
-To be provided.
+C++, Python, Java, JavaScript
+
+### Web Technologies
+HTML, CSS
 
 ### Frameworks and Tools
 To be provided.
