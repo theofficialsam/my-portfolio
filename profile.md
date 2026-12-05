@@ -58,7 +58,7 @@ None.
 ## 8. Links
 - **GitHub:** https://github.com/theofficialsam
 - **LinkedIn:** Not included
-- **Email for public contact:** To be provided (optional)
+- **Email for public contact:** notyourprimesam@gmail.com
 
 ## 9. Career Goals
 To be provided.
