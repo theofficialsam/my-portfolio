@@ -18,7 +18,7 @@ To be provided.
 ## 4. Education
 - **Institution:** IUB
 - **Program / Degree:** To be provided
-- **Current year / Graduation year:** To be provided
+- **Current year / Graduation year:** 3rd semester (graduation year to be provided)
 
 ## 5. Skills
 ### Programming Languages
