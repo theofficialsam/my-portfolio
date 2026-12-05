@@ -16,7 +16,7 @@ To be provided.
 To be provided.
 
 ## 4. Education
-- **Institution:** To be provided
+- **Institution:** IUB
 - **Program / Degree:** To be provided
 - **Current year / Graduation year:** To be provided
 
