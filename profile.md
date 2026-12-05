@@ -53,7 +53,7 @@ To be provided.
 - **Live demo:** To be provided, if available
 
 ## 7. Certifications and Achievements
-To be provided.
+None.
 
 ## 8. Links
 - **GitHub:** https://github.com/theofficialsam
