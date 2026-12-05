@@ -18,7 +18,7 @@ To be provided.
 ## 4. Education
 - **Institution:** IUB
 - **Program / Degree:** Bachelor of Science in Computer Science (BSCS)
-- **Current year / Graduation year:** 3rd semester (graduation year to be provided)
+- **Current year / Graduation year:** 3rd semester / 2029
 
 ## 5. Skills
 ### Programming Languages
