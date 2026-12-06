@@ -74,7 +74,10 @@ Currently exploring different areas of computer science and software development
 - **Contact options:** Public email, GitHub, and a contact form.
 - **Contact form:** Include a form so visitors can send a message directly from the portfolio.
 
-## 11. Portfolio Design Preferences
+## 11. Responsive Design
+- **Device support:** Equal focus on desktop, tablet, and mobile, with a fully responsive layout.
+
+## 12. Portfolio Design Preferences
 - **Overall style:** Minimal, clean, and professional
 - **Visual experience:** Creative, animated, and interactive
 - **Direction:** Keep the layout uncluttered and professional, using subtle animations and interactive details to make the experience engaging without overwhelming the content.
