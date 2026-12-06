@@ -44,8 +44,10 @@ To be provided.
 - **Status:** Active development
 
 ### Safe App Lock
-- **Description:** To be provided
-- **Technologies:** To be provided
+- **Description:** An Android app-lock project planned to protect user-selected apps with PIN and optional biometric authentication. The repository currently contains the project foundation, Android/Gradle setup, initial Material 3 home screen, and engineering documentation. Core app-lock features are still on the roadmap.
+- **Technologies:** Kotlin, Jetpack Compose, Android Jetpack libraries, MVVM-oriented architecture, Coroutines, Flow, Android Biometric APIs, Android Keystore, DataStore
+- **Platform:** Android 10 (API 29) minimum
+- **Status:** Foundation phase; core features are planned, not yet implemented
 - **GitHub:** https://github.com/theofficialsam/Safe-App-Lock
 
 ### SAMS App
