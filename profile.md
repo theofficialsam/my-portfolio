@@ -74,6 +74,7 @@ Currently exploring different areas of computer science and software development
 - **Overall style:** Minimal, clean, and professional
 - **Visual experience:** Creative, animated, and interactive
 - **Direction:** Keep the layout uncluttered and professional, using subtle animations and interactive details to make the experience engaging without overwhelming the content.
+- **Color theme:** Creative freedom; choose a cohesive palette that suits the design.
 
 ---
 
