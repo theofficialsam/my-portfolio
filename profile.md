@@ -13,7 +13,7 @@
 To be provided.
 
 ## 3. About Me
-To be provided.
+I am a BS Computer Science student at IUB, currently in my 3rd semester. I enjoy programming and building projects while exploring different areas of computer science and software development.
 
 ## 4. Education
 - **Institution:** IUB
@@ -65,7 +65,7 @@ None.
 - **Email for public contact:** notyourprimesam@gmail.com
 
 ## 9. Career Goals
-To be provided.
+Currently exploring different areas of computer science and software development to discover my interests.
 
 ---
 
