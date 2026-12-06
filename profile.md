@@ -10,7 +10,9 @@
 - **Profile photo:** No photo; use a typography-focused hero section.
 
 ## 2. Introduction
-To be provided.
+**Headline:** Turning Ideas Into Digital Experiences.
+
+**Introduction:** I'm M. Sammar Ayub, a computer science student who enjoys solving problems, building web experiences, and exploring new technologies.
 
 ## 3. About Me
 I am a BS Computer Science student at IUB, currently in my 3rd semester. I enjoy solving problems, building logical solutions, creating websites and user interfaces, and experimenting with new technologies. I am exploring different areas of computer science and software development to discover where I want to focus.
