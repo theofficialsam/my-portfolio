@@ -13,7 +13,7 @@
 To be provided.
 
 ## 3. About Me
-I am a BS Computer Science student at IUB, currently in my 3rd semester. I enjoy programming and building projects while exploring different areas of computer science and software development.
+I am a BS Computer Science student at IUB, currently in my 3rd semester. I enjoy solving problems, building logical solutions, creating websites and user interfaces, and experimenting with new technologies. I am exploring different areas of computer science and software development to discover where I want to focus.
 
 ## 4. Education
 - **Institution:** IUB
@@ -33,7 +33,10 @@ HTML, CSS
 - Visual Studio Code (VS Code)
 
 ### Other Skills
-To be provided.
+- Problem-solving
+- Logical thinking
+- UI development
+- Experimenting with new technologies
 
 ## 6. Projects
 ### SAM
@@ -65,7 +68,7 @@ None.
 - **Email for public contact:** notyourprimesam@gmail.com
 
 ## 9. Career Goals
-Currently exploring different areas of computer science and software development to discover my interests.
+Currently exploring different areas of computer science and software development, with interests in problem-solving, web interfaces, and learning new technologies.
 
 ---
 
