@@ -7,7 +7,7 @@
 - **Display name:** M.Sammar Ayub
 - **Professional title:** BS Computer Science Student
 - **Location (optional):** To be provided
-- **Profile photo:** To be provided
+- **Profile photo:** No photo; use a typography-focused hero section.
 
 ## 2. Introduction
 To be provided.
@@ -75,6 +75,7 @@ Currently exploring different areas of computer science and software development
 - **Visual experience:** Creative, animated, and interactive
 - **Direction:** Keep the layout uncluttered and professional, using subtle animations and interactive details to make the experience engaging without overwhelming the content.
 - **Color theme:** Creative freedom; choose a cohesive palette that suits the design.
+- **Hero section:** No profile photo. Use a typography-focused layout that highlights the name, introduction, and developer identity.
 
 ---
 
