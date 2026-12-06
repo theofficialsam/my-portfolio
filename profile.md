@@ -70,6 +70,11 @@ None.
 ## 9. Career Goals
 Currently exploring different areas of computer science and software development, with interests in problem-solving, web interfaces, and learning new technologies.
 
+## 10. Portfolio Design Preferences
+- **Overall style:** Minimal, clean, and professional
+- **Visual experience:** Creative, animated, and interactive
+- **Direction:** Keep the layout uncluttered and professional, using subtle animations and interactive details to make the experience engaging without overwhelming the content.
+
 ---
 
 *We will update this file as details are confirmed. Do not add passwords, private contact details, or other sensitive information to this public repository.*
