@@ -78,11 +78,15 @@ Currently exploring different areas of computer science and software development
 - **Device support:** Equal focus on desktop, tablet, and mobile, with a fully responsive layout.
 
 ## 12. Portfolio Design Preferences
-- **Overall style:** Minimal, clean, and professional
+- **Reference website:** https://nitehawk.co/
+- **Reference direction:** Recreate the overall visual style, page structure, spacing, typography, section transitions, and interaction feel of the reference, adapted into a personal developer portfolio. Do not reuse Nitehawk's branding, business copy, logos, testimonials, or unsupported statistics.
+- **Overall style:** Minimal, clean, polished, and professional
 - **Visual experience:** Creative, animated, and interactive
-- **Direction:** Keep the layout uncluttered and professional, using subtle animations and interactive details to make the experience engaging without overwhelming the content.
-- **Color theme:** Creative freedom; choose a cohesive palette that suits the design.
+- **Direction:** Use a strong hero section with clear headline and CTA, a compact highlight/stat area using only genuine personal information, a technology/skills showcase, featured project sections, an About section, and a simple contact footer. Keep the layout uncluttered with refined motion and interactive details.
+- **Color theme:** Use creative freedom to choose a cohesive palette inspired by the reference.
 - **Hero section:** No profile photo. Use a typography-focused layout that highlights the name, introduction, and developer identity.
+- **Contact UI:** Email and GitHub links only; no contact form.
+- **Responsive behavior:** Match the reference's polished desktop experience while adapting cleanly to tablet and mobile.
 
 ---
 
