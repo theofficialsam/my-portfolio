@@ -71,8 +71,8 @@ None.
 Currently exploring different areas of computer science and software development, with interests in problem-solving, web interfaces, and learning new technologies.
 
 ## 10. Contact Section
-- **Contact options:** Public email, GitHub, and a contact form.
-- **Contact form:** Include a form so visitors can send a message directly from the portfolio.
+- **Contact options:** Public email and GitHub.
+- **Contact form:** Do not include a contact form.
 
 ## 11. Responsive Design
 - **Device support:** Equal focus on desktop, tablet, and mobile, with a fully responsive layout.
